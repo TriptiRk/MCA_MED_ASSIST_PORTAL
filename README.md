@@ -61,11 +61,14 @@ cd frontend
 npm install
 npm run dev
 
-4️⃣ Running Ollama Model
 
-Make sure Ollama is installed:
-Download Ollama
 
 Run your trained model:
 
 ollama run med-assist-model
+
+```
+4️⃣ Running Ollama Model
+
+Make sure Ollama is installed:
+Download Ollama -https://ollama.com/download/windows
